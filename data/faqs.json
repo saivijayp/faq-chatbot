@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "category": "College Admission",
+    "question": "How can I apply for admission to the college?",
+    "keywords": "apply admission process form registration enroll joining online portal application",
+    "answer": "You can apply online through the college admissions portal. Fill out the application form, upload the required documents, pay the application fee, and submit it before the deadline. Shortlisted candidates will be notified via email for counseling or document verification."
+  },
+  {
+    "id": 2,
+    "category": "College Admission",
+    "question": "What are the eligibility criteria for undergraduate admission?",
+    "keywords": "eligibility criteria qualification marks percentage 12th requirement admission undergraduate",
+    "answer": "Applicants for undergraduate programs must have passed Class 12 (or equivalent) from a recognized board with at least 50% aggregate marks (45% for reserved categories). Some technical courses may also require Mathematics, Physics, or Chemistry as core subjects."
+  },
+  {
+    "id": 3,
+    "category": "College Admission",
+    "question": "What documents are required during admission?",
+    "keywords": "documents certificates marksheet id proof transfer certificate tc photo admission checklist",
+    "answer": "You need to submit your Class 10 and Class 12 marksheets, Transfer Certificate (TC), Migration Certificate (if applicable), Conduct Certificate, government ID proof (Aadhaar/Passport), passport-size photographs, and category/income certificate if claiming reservation or scholarship."
+  },
+  {
+    "id": 4,
+    "category": "Course Details",
+    "question": "What courses and programs does the college offer?",
+    "keywords": "courses programs degrees departments branches btech bsc bca bcom mba mca offered",
+    "answer": "Our college offers undergraduate programs including B.Tech (Computer Science, Electronics, Mechanical), BCA, B.Sc (Data Science), B.Com, and BBA, as well as postgraduate programs like M.Tech, MCA, and MBA."
+  },
+  {
+    "id": 5,
+    "category": "Course Details",
+    "question": "What is the duration of undergraduate and postgraduate courses?",
+    "keywords": "duration years semesters length course time btech bca bsc mba mca",
+    "answer": "Undergraduate degrees like BCA, B.Sc, B.Com, and BBA take 3 years (6 semesters), while B.Tech takes 4 years (8 semesters). Postgraduate programs such as MBA, MCA, and M.Tech are 2 years (4 semesters) long."
+  },
+  {
+    "id": 6,
+    "category": "Course Details",
+    "question": "Can I choose elective subjects or change my branch?",
+    "keywords": "elective subjects specialization branch change stream switch minor course",
+    "answer": "Yes, students can choose open and departmental electives starting from the 3rd semester. Branch changes are permitted only at the end of the 1st year, subject to seat availability and a minimum CGPA requirement (usually 8.0 or above)."
+  },
+  {
+    "id": 7,
+    "category": "Fees Structure",
+    "question": "What is the annual tuition fee structure?",
+    "keywords": "fees tuition cost money charges annual semester structure college fee",
+    "answer": "Approximate annual tuition fees are: B.Tech – ₹1,20,000; BCA / B.Sc – ₹65,000; B.Com / BBA – ₹50,000; MBA / MCA – ₹1,10,000. Examination, laboratory, and hostel fees are charged separately."
+  },
+  {
+    "id": 8,
+    "category": "Fees Structure",
+    "question": "How can I pay my college fees and are installments allowed?",
+    "keywords": "pay fee payment online upi card bank draft installment deadline late fine",
+    "answer": "Fees can be paid online through the student portal using UPI, net banking, debit/credit cards, or at the college accounts office via Demand Draft. Yes, fees may be paid in two semester-wise installments before the notified due dates to avoid late fines."
+  },
+  {
+    "id": 9,
+    "category": "Fees Structure",
+    "question": "What is the fee refund policy if I withdraw my admission?",
+    "keywords": "refund cancel withdrawal admission fee return money back policy",
+    "answer": "If you withdraw before the commencement of classes, the tuition fee is refunded after deducting a standard processing charge as per regulatory guidelines. After classes start, refunds are prorated based on the date of withdrawal. Submit a written request to the accounts office."
+  },
+  {
+    "id": 10,
+    "category": "Examination Schedules",
+    "question": "When are the semester examinations conducted?",
+    "keywords": "exam examination schedule timetable dates semester mid end final test",
+    "answer": "Odd semester final exams are usually held in November–December, and even semester final exams are held in April–May. Internal mid-semester tests take place roughly halfway through each semester. Detailed timetables are published on the student portal 3 weeks prior."
+  },
+  {
+    "id": 11,
+    "category": "Examination Schedules",
+    "question": "How do I download my hall ticket or admit card for exams?",
+    "keywords": "hall ticket admit card download exam pass roll number portal",
+    "answer": "You can download your hall ticket from the student portal about one week before exams begin. Make sure all fee dues are cleared and you meet the minimum attendance requirement, otherwise the hall ticket download will be blocked."
+  },
+  {
+    "id": 12,
+    "category": "Examination Schedules",
+    "question": "What is the process for exam revaluation or supplementary exams?",
+    "keywords": "revaluation rechecking backlog arrear supplementary retest reexam marks result",
+    "answer": "Students can apply for answer-sheet revaluation within 7 days of result declaration by submitting the online form and nominal fee. If you fail a subject, you can register for the supplementary/backlog exam conducted at the end of the next semester cycle."
+  },
+  {
+    "id": 13,
+    "category": "Attendance Requirements",
+    "question": "What is the minimum attendance required to appear for exams?",
+    "keywords": "attendance minimum percentage required mandatory shortage classes exams",
+    "answer": "Students must maintain a minimum of 75% attendance in each subject (both theory and practical) to be eligible for semester examinations. Attendance is updated weekly on the student portal."
+  },
+  {
+    "id": 14,
+    "category": "Attendance Requirements",
+    "question": "Can I get attendance relaxation for medical reasons?",
+    "keywords": "medical leave condonation relaxation shortage sick certificate attendance",
+    "answer": "Yes, a condonation of up to 10% (bringing the threshold down to 65%) may be granted for genuine medical emergencies or official college representation. Submit a valid medical certificate and leave application to your Head of Department within 5 days of returning."
+  },
+  {
+    "id": 15,
+    "category": "Library Facilities",
+    "question": "What are the central library timings?",
+    "keywords": "library hours timings open close weekend sunday exam reading room",
+    "answer": "The central library is open Monday to Saturday from 8:30 AM to 8:00 PM. During semester examinations, reading room hours are extended until 10:00 PM. It remains closed on Sundays and public holidays."
+  },
+  {
+    "id": 16,
+    "category": "Library Facilities",
+    "question": "How many books can I borrow from the library and for how long?",
+    "keywords": "borrow books issue return renew limit fine library card duration",
+    "answer": "Undergraduate students can borrow up to 3 books at a time for 14 days, and postgraduate students can borrow up to 5 books. Books can be renewed once if not reserved by another student. A fine of ₹5 per day per book applies for overdue returns."
+  },
+  {
+    "id": 17,
+    "category": "Library Facilities",
+    "question": "Does the library provide digital resources and e-books?",
+    "keywords": "digital library ebooks journals ieee wifi computers online database resources",
+    "answer": "Yes, the library offers high-speed Wi-Fi, computer terminals, and access to e-books, research journals, previous-year question papers, and online databases using your student login credentials."
+  },
+  {
+    "id": 18,
+    "category": "Hostel Facilities",
+    "question": "Are hostel facilities available for both boys and girls?",
+    "keywords": "hostel accommodation room boys girls campus wifi laundry facilities",
+    "answer": "Yes, separate on-campus hostels are available for boys and girls with 24/7 security, Wi-Fi, purified drinking water, study rooms, power backup, laundry services, and common recreational areas."
+  },
+  {
+    "id": 19,
+    "category": "Hostel Facilities",
+    "question": "What are the hostel and mess fees?",
+    "keywords": "hostel mess food dining charges rent room cost accommodation",
+    "answer": "Hostel accommodation costs approximately ₹45,000 per year for a shared room and ₹65,000 for a single room. Mess charges (covering breakfast, lunch, evening snacks, and dinner) are approximately ₹36,000 per year."
+  },
+  {
+    "id": 20,
+    "category": "Hostel Facilities",
+    "question": "What are the hostel rules and entry curfew timings?",
+    "keywords": "hostel rules curfew entry timing gate visitors outing leave warden",
+    "answer": "The hostel main gate closes at 9:30 PM on weekdays and 10:00 PM on weekends. Students need prior written permission from the warden for overnight outings or weekend visits home. Visitors are allowed only in the designated waiting area during visiting hours."
+  },
+  {
+    "id": 21,
+    "category": "Placement Opportunities",
+    "question": "Does the college have a placement cell and which companies visit?",
+    "keywords": "placement cell jobs recruiters companies campus drive package salary career",
+    "answer": "Yes, our Training and Placement Cell actively invites top companies every year, including IT firms, consulting companies, and core engineering recruiters. Recent placement drives featured average packages between ₹5.5 LPA and ₹7.5 LPA, with top offers going even higher."
+  },
+  {
+    "id": 22,
+    "category": "Placement Opportunities",
+    "question": "Who is eligible to participate in campus placements?",
+    "keywords": "placement eligibility criteria cgpa backlogs final year students drive",
+    "answer": "Final-year students with no active backlogs and a minimum CGPA of 6.0 (some companies require 6.5 or 7.0) are eligible to register for campus placement drives. Pre-placement training attendance is also recommended."
+  },
+  {
+    "id": 23,
+    "category": "Placement Opportunities",
+    "question": "Does the college offer internship support and interview training?",
+    "keywords": "internship training mock interview resume aptitude coding workshop skill",
+    "answer": "Yes, the placement cell organizes aptitude workshops, coding bootcamps, resume-building sessions, group discussions, and mock interviews starting from the 5th semester. It also assists students in securing summer internships."
+  },
+  {
+    "id": 24,
+    "category": "Scholarships",
+    "question": "What scholarships are available for students?",
+    "keywords": "scholarship financial aid merit discount grant waiver fee assistance",
+    "answer": "The college offers merit-based scholarships for academic toppers, need-based financial aid for economically weaker sections, sports quota scholarships, and assistance with applying for state and central government scholarship schemes."
+  },
+  {
+    "id": 25,
+    "category": "Scholarships",
+    "question": "How can I apply for a scholarship?",
+    "keywords": "apply scholarship form deadline documents income certificate renewal",
+    "answer": "You can apply through the scholarship section of the student portal within 30 days of semester commencement. Upload your academic transcripts, income certificate, bank details, and any supporting awards. Scholarships are renewed annually based on performance and attendance."
+  },
+  {
+    "id": 26,
+    "category": "Contact Information",
+    "question": "How can I contact the college office?",
+    "keywords": "contact phone number email address location helpline support reach",
+    "answer": "You can reach the college administration at Phone: +91-98765-43210, Email: info@brightfuturecollege.edu, or Admissions Desk: admissions@brightfuturecollege.edu. Campus Address: 42 Knowledge Park Road, Bengaluru – 560001."
+  },
+  {
+    "id": 27,
+    "category": "Contact Information",
+    "question": "What are the college administrative office timings?",
+    "keywords": "office timings hours working days open saturday closed admin counter",
+    "answer": "The administrative and accounts offices are open Monday to Friday from 9:00 AM to 5:00 PM, and on Saturday from 9:00 AM to 1:00 PM. Offices are closed on Sundays and declared public holidays."
+  }
+]
